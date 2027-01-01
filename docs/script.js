@@ -27,7 +27,7 @@ function showFolders(folders){
         const card=document.createElement("div");
         card.className="folder";
         card.innerHTML=`
-		<img class="folder-icon" src="docs/png/folder1.png" alt="folder">
+		<img class="folder-icon" src="https://emydelaporte-lang.github.io/whovian-rpg/png/folder.png" alt="folder">
 		<div class="name">${folder.name}</div>
 	`;
 
@@ -48,7 +48,7 @@ function showImages(images){
         card.className="icon";
         card.innerHTML=`
             <img src="${image.download_url}" alt="">
-            <button class="copy" title="docs/png/folder1.png">⧉</button>
+            <button class="copy" title="docs/png/folder.png">⧉</button>
         `;
         const button=card.querySelector(".copy");
 
