@@ -1,6 +1,6 @@
 const USER="emydelaporte-lang";
 const REPO="whovian-rpg";
-const ROOT="code galerie";
+const ROOT="créations";
  
 const gallery=document.getElementById("gallery");
 const back=document.getElementById("back");
