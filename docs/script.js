@@ -27,7 +27,7 @@ function showFolders(folders){
         const card=document.createElement("div");
         card.className="folder";
         card.innerHTML=`
-		<img class="folder-icon" src="./png/folder.png" alt="folder">
+		<img class="folder-icon" src="https://64.media.tumblr.com/9306381d7d963ecc1c3a054d117459b7/8811851be81bf731-65/s250x400/38ce4c05c306f52ab7d2f68b1f3719d6e79cba5c.pnj" alt="folder">
 		<div class="name">${folder.name}</div>
 	`;
 
