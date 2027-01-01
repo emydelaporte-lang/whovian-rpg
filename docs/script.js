@@ -48,7 +48,7 @@ function showImages(images){
         card.className="icon";
         card.innerHTML=`
             <img src="${image.download_url}" alt="">
-            <button class="copy" title="Copier l'URL">⧉</button>
+            <button class="copy" title="https://64.media.tumblr.com/9306381d7d963ecc1c3a054d117459b7/8811851be81bf731-65/s250x400/38ce4c05c306f52ab7d2f68b1f3719d6e79cba5c.pnj">⧉</button>
         `;
         const button=card.querySelector(".copy");
 
